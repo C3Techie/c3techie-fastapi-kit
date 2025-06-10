@@ -12,6 +12,8 @@ from app.core.exceptions import (
 from app.core.middleware import LoggingMiddleware
 from app.core.rate_limiter import init_rate_limiter
 
+import utils.transport
+import utils.session
 REDIS_URL = settings.REDIS_URL
 
 
